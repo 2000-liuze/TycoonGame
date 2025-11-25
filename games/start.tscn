@@ -1,0 +1,5094 @@
+[gd_scene load_steps=6 format=3 uid="uid://dpx6hlik5ht2q"]
+
+[ext_resource type="Script" uid="uid://cg5v5x41dipke" path="res://Scripts/menu.gd" id="1_gvgce"]
+[ext_resource type="Texture2D" uid="uid://eanfkh57c2mh" path="res://assets/Modern tiles_Free/Old/Tileset_48x48_16.png" id="2_68g3i"]
+[ext_resource type="Texture2D" uid="uid://d38kavl7vojad" path="res://assets/Modern tiles_Free/free_overview.png" id="3_rat3o"]
+[ext_resource type="Texture2D" uid="uid://djngqr24rb3xo" path="res://assets/Modern tiles_Free/Old/Tileset_48x48_9.png" id="3_saqw8"]
+[ext_resource type="Texture2D" uid="uid://bs7y7f2v6wk8d" path="res://assets/Modern tiles_Free/Interiors_free/48x48/Room_Builder_free_48x48.png" id="5_a7mgd"]
+
+[node name="menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 354.0
+offset_top = 49.0
+offset_right = -724.4
+offset_bottom = -497.40002
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(5, 5)
+script = ExtResource("1_gvgce")
+
+[node name="Node2D" type="Node2D" parent="."]
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="Sprite2D5" type="Sprite2D" parent="Node2D"]
+position = Vector2(33.500015, -28.850029)
+scale = Vector2(0.16567159, 0.16436781)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(196.52197, 303.08853, 134.94012, 78.8931)
+
+[node name="Sprite2D6" type="Sprite2D" parent="Node2D"]
+position = Vector2(11.412384, -28.850029)
+scale = Vector2(0.16436777, 0.16436781)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(196.52197, 303.08853, 134.94012, 78.8931)
+
+[node name="Sprite2D7" type="Sprite2D" parent="Node2D"]
+position = Vector2(-10.587738, -28.850029)
+scale = Vector2(0.16436777, 0.16436781)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(196.52197, 303.08853, 134.94012, 78.8931)
+
+[node name="Sprite2D149" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, -34.399998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D150" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, -34.399998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D151" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, -29.200006)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D152" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, -29.199997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D153" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, -23.999973)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D154" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, -23.999973)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D155" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, -18.800007)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D156" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, -18.8)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D157" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, -13.599997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D158" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, -13.599997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D159" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, -8.399986)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D160" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, -8.399986)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D161" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, -3.199967)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D162" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, -3.199967)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D163" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, 1.9999924)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D164" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, 2)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D165" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, 7.0000668)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D166" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, 7.0000668)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D167" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, 12.200058)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D168" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, 12.200073)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D169" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, 17.399813)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D170" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, 17.399813)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D171" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, 22.599775)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D172" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, 22.599794)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D173" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, 27.799788)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D174" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, 27.799788)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D175" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D176" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D177" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20001, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D178" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.000175, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D179" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D180" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D181" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.800076, -34.399998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D182" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.600338, -34.399998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D183" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.600338, -29.200006)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D184" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.800076, -29.199997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D185" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.800076, -23.999973)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D186" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.600338, -23.999973)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D187" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.600338, -18.800007)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D188" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.800076, -18.8)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D189" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.800076, -13.599997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D190" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.600338, -13.599997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D191" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.600338, -8.399986)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D192" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.800076, -8.399986)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D193" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.800076, -3.199967)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D194" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.600338, -3.199967)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D195" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.600338, 1.9999924)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D196" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.800076, 2)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D197" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.800076, 7.0000668)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D198" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.600338, 7.0000668)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D199" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.600338, 12.200058)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D200" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.800076, 12.200073)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D201" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.800076, 17.399813)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D202" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.600338, 17.399813)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D203" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.600338, 22.599775)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D204" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.800076, 22.599794)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D205" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.800076, 27.799788)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D206" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.600338, 27.799788)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D207" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.600338, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D208" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.800076, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D209" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.800076, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D210" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.600338, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D211" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.600338, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D212" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.800076, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D213" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, -34.399998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D214" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200096, -34.399998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D215" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200096, -29.200006)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D216" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, -29.199997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D217" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, -23.999973)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D218" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200096, -23.999973)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D219" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200096, -18.800007)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D220" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, -18.8)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D221" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, -13.599997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D222" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200096, -13.599997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D223" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200096, -8.399986)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D224" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, -8.399986)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D225" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, -3.199967)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D226" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200096, -3.199967)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D227" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200096, 1.9999924)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D228" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, 2)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D229" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, 7.0000668)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D230" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200096, 7.0000668)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D231" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200096, 12.200058)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D232" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, 12.200073)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D233" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, 17.399813)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D234" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200096, 17.399813)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D235" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200096, 22.599775)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D236" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, 22.599794)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D237" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, 27.799788)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D238" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200096, 27.799788)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D239" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200096, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D240" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D241" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D242" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200096, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D243" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200096, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D244" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D257" type="Sprite2D" parent="Node2D"]
+position = Vector2(19.20005, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D258" type="Sprite2D" parent="Node2D"]
+position = Vector2(24.399872, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D259" type="Sprite2D" parent="Node2D"]
+position = Vector2(24.399872, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D260" type="Sprite2D" parent="Node2D"]
+position = Vector2(19.20005, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D261" type="Sprite2D" parent="Node2D"]
+position = Vector2(29.600067, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D262" type="Sprite2D" parent="Node2D"]
+position = Vector2(34.799873, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D263" type="Sprite2D" parent="Node2D"]
+position = Vector2(34.799873, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D264" type="Sprite2D" parent="Node2D"]
+position = Vector2(29.600067, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D265" type="Sprite2D" parent="Node2D"]
+position = Vector2(40.00025, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D266" type="Sprite2D" parent="Node2D"]
+position = Vector2(45.19996, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D267" type="Sprite2D" parent="Node2D"]
+position = Vector2(45.19996, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D268" type="Sprite2D" parent="Node2D"]
+position = Vector2(40.00025, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D245" type="Sprite2D" parent="Node2D"]
+position = Vector2(-43.000137, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D246" type="Sprite2D" parent="Node2D"]
+position = Vector2(-37.800503, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D247" type="Sprite2D" parent="Node2D"]
+position = Vector2(-37.800503, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D248" type="Sprite2D" parent="Node2D"]
+position = Vector2(-43.000153, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D249" type="Sprite2D" parent="Node2D"]
+position = Vector2(-32.59994, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D250" type="Sprite2D" parent="Node2D"]
+position = Vector2(-27.400234, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D251" type="Sprite2D" parent="Node2D"]
+position = Vector2(-27.400234, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D252" type="Sprite2D" parent="Node2D"]
+position = Vector2(-32.59994, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D253" type="Sprite2D" parent="Node2D"]
+position = Vector2(-22.199707, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D254" type="Sprite2D" parent="Node2D"]
+position = Vector2(-16.999939, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D255" type="Sprite2D" parent="Node2D"]
+position = Vector2(-16.999939, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D256" type="Sprite2D" parent="Node2D"]
+position = Vector2(-22.199707, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D269" type="Sprite2D" parent="Node2D"]
+position = Vector2(-1.6000061, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D270" type="Sprite2D" parent="Node2D"]
+position = Vector2(3.599762, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D271" type="Sprite2D" parent="Node2D"]
+position = Vector2(3.599762, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D272" type="Sprite2D" parent="Node2D"]
+position = Vector2(-1.6000061, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D277" type="Sprite2D" parent="Node2D"]
+position = Vector2(-11.79977, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D278" type="Sprite2D" parent="Node2D"]
+position = Vector2(-6.600006, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D279" type="Sprite2D" parent="Node2D"]
+position = Vector2(-6.600006, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D280" type="Sprite2D" parent="Node2D"]
+position = Vector2(-11.79977, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D273" type="Sprite2D" parent="Node2D"]
+position = Vector2(8.800209, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D274" type="Sprite2D" parent="Node2D"]
+position = Vector2(14.000008, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D275" type="Sprite2D" parent="Node2D"]
+position = Vector2(14.000008, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D276" type="Sprite2D" parent="Node2D"]
+position = Vector2(8.800209, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="覆盖27" type="Sprite2D" parent="Node2D"]
+position = Vector2(-29.000076, 32.80002)
+scale = Vector2(0.32373384, 0.22641511)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(592.3334, 556.78235, 24.632202, 53.19409)
+
+[node name="覆盖28" type="Sprite2D" parent="Node2D"]
+position = Vector2(-35.600067, 32.80002)
+scale = Vector2(0.32373384, 0.22641511)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(592.3334, 556.78235, 24.632202, 53.19409)
+
+[node name="覆盖29" type="Sprite2D" parent="Node2D"]
+position = Vector2(-43.200066, 32.80002)
+scale = Vector2(0.32373384, 0.22641511)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(592.3334, 556.78235, 24.632202, 53.19409)
+
+[node name="覆盖30" type="Sprite2D" parent="Node2D"]
+position = Vector2(-43.400055, 32.80002)
+scale = Vector2(0.32373384, 0.22641511)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(592.3334, 556.78235, 24.632202, 53.19409)
+
+[node name="覆盖" type="Sprite2D" parent="Node2D"]
+position = Vector2(-43.000008, 32.634457)
+scale = Vector2(0.29492906, 0.3838308)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(821.80096, 66.43228, 29.116943, 29.114975)
+
+[node name="Sprite2D40" type="Sprite2D" parent="Node2D"]
+position = Vector2(-34.400005, 30.900007)
+scale = Vector2(0.3826087, 0.28888884)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(827.0787, 69.110855, 23.839233, 27.528435)
+
+[node name="覆盖26" type="Sprite2D" parent="Node2D"]
+position = Vector2(-21.80014, 32.80002)
+scale = Vector2(0.32373384, 0.22641511)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(592.3334, 556.78235, 24.632202, 53.19409)
+
+[node name="Sprite2D39" type="Sprite2D" parent="Node2D"]
+position = Vector2(-26.255705, 32.648857)
+scale = Vector2(-0.27815124, 0.37253204)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(821.80096, 66.43228, 29.116943, 30.207008)
+
+[node name="Sprite2D41" type="Sprite2D" parent="Node2D"]
+position = Vector2(27.200012, 30.767242)
+scale = Vector2(0.29492906, 0.26885056)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(821.80096, 66.43228, 29.116943, 29.114975)
+
+[node name="覆盖8" type="Sprite2D" parent="Node2D"]
+position = Vector2(26.5999, 32.80002)
+scale = Vector2(0.32373384, 0.22641511)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(592.3334, 556.78235, 24.632202, 53.19409)
+
+[node name="覆盖20" type="Sprite2D" parent="Node2D"]
+position = Vector2(18.799866, 32.80002)
+scale = Vector2(0.32373384, 0.22641511)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(592.3334, 556.78235, 24.632202, 53.19409)
+
+[node name="覆盖21" type="Sprite2D" parent="Node2D"]
+position = Vector2(10.999847, 32.80002)
+scale = Vector2(0.32373384, 0.22641511)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(592.3334, 556.78235, 24.632202, 53.19409)
+
+[node name="覆盖22" type="Sprite2D" parent="Node2D"]
+position = Vector2(3.1998596, 32.80002)
+scale = Vector2(0.32373384, 0.22641511)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(592.3334, 556.78235, 24.632202, 53.19409)
+
+[node name="覆盖23" type="Sprite2D" parent="Node2D"]
+position = Vector2(-4.2001495, 32.80002)
+scale = Vector2(0.32373384, 0.22641511)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(592.3334, 556.78235, 24.632202, 53.19409)
+
+[node name="覆盖24" type="Sprite2D" parent="Node2D"]
+position = Vector2(-9.600143, 32.80002)
+scale = Vector2(0.32373384, 0.22641511)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(592.3334, 556.78235, 24.632202, 53.19409)
+
+[node name="覆盖25" type="Sprite2D" parent="Node2D"]
+position = Vector2(-15.600143, 32.80002)
+scale = Vector2(0.32373384, 0.22641511)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(592.3334, 556.78235, 24.632202, 53.19409)
+
+[node name="覆盖9" type="Sprite2D" parent="Node2D"]
+position = Vector2(39.257496, 32.80002)
+scale = Vector2(0.7285423, 0.22641511)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(592.3334, 556.78235, 24.632202, 53.19409)
+
+[node name="覆盖65" type="Sprite2D" parent="Node2D"]
+position = Vector2(27.000061, 32.53446)
+scale = Vector2(0.29492906, 0.39072737)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(821.80096, 66.43228, 29.116943, 29.640953)
+
+[node name="Sprite2D42" type="Sprite2D" parent="Node2D"]
+position = Vector2(35.399933, 31.016352)
+scale = Vector2(0.3826087, 0.29508546)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(827.0787, 69.839096, 23.839233, 27.13121)
+
+[node name="Sprite2D43" type="Sprite2D" parent="Node2D"]
+position = Vector2(43.885387, 32.531475)
+scale = Vector2(-0.27409008, 0.38109106)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(821.80096, 66.43228, 29.116943, 30.207008)
+
+[node name="Sprite2D45" type="Sprite2D" parent="Node2D"]
+position = Vector2(35.321564, 36.461304)
+scale = Vector2(-0.49022713, 0.09565602)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(820.70624, 183.75874, 49.17804, 38.932602)
+
+[node name="Sprite2D615" type="Sprite2D" parent="Node2D"]
+position = Vector2(81.59987, 12.200058)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D624" type="Sprite2D" parent="Node2D"]
+position = Vector2(81.59985, 17.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="覆盖4" type="Sprite2D" parent="Node2D"]
+position = Vector2(84.36178, 14.017228)
+scale = Vector2(0.36125794, 0.41260502)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(821.80096, 66.43228, 29.116943, 29.114975)
+
+[node name="覆盖3" type="Sprite2D" parent="Node2D"]
+position = Vector2(83.6848, 14.000001)
+scale = Vector2(0.32373384, 0.22641511)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(592.3334, 556.78235, 24.632202, 53.19409)
+
+[node name="覆盖10" type="Sprite2D" parent="Node2D"]
+position = Vector2(-97.60001, 32.800003)
+scale = Vector2(0.32373384, 0.22641511)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(592.3334, 556.78235, 24.632202, 53.19409)
+
+[node name="Sprite2D611" type="Sprite2D" parent="Node2D"]
+position = Vector2(-79.399994, 38.200012)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D637" type="Sprite2D" parent="Node2D"]
+position = Vector2(-84.600006, 38.200012)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="覆盖11" type="Sprite2D" parent="Node2D"]
+position = Vector2(-90.20003, 32.800003)
+scale = Vector2(0.32373384, 0.22641511)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(592.3334, 556.78235, 24.632202, 53.19409)
+
+[node name="覆盖18" type="Sprite2D" parent="Node2D"]
+position = Vector2(-83.20003, 32.800003)
+scale = Vector2(0.32373384, 0.22641511)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(592.3334, 556.78235, 24.632202, 53.19409)
+
+[node name="覆盖19" type="Sprite2D" parent="Node2D"]
+position = Vector2(-80.400024, 32.800003)
+scale = Vector2(0.32373384, 0.22641511)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(592.3334, 556.78235, 24.632202, 53.19409)
+
+[node name="Sprite2D613" type="Sprite2D" parent="Node2D"]
+position = Vector2(97.600006, 12.600002)
+scale = Vector2(0.44444454, 0.28461546)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(584.4291, 556.77563, 45.565247, 52.567078)
+
+[node name="Sprite2D614" type="Sprite2D" parent="Node2D"]
+position = Vector2(109.30771, 13.627405)
+scale = Vector2(-0.26148534, 0.23688279)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(566.4564, 556.3253, 25.000977, 53.056763)
+
+[node name="Sprite2D46" type="Sprite2D" parent="Node2D"]
+position = Vector2(-34.777668, 36.461304)
+scale = Vector2(-0.48665458, 0.09565602)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(820.70624, 183.75874, 49.17804, 38.932602)
+
+[node name="覆盖2" type="Sprite2D" parent="Node2D"]
+position = Vector2(-97.32354, 32.434452)
+scale = Vector2(0.29492906, 0.3838308)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(821.80096, 66.43228, 29.116943, 29.114975)
+
+[node name="Sprite2D609" type="Sprite2D" parent="Node2D"]
+position = Vector2(-88.72356, 30.700005)
+scale = Vector2(0.3826087, 0.28888884)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(827.0787, 69.110855, 23.839233, 27.528435)
+
+[node name="覆盖13" type="Sprite2D" parent="Node2D"]
+position = Vector2(-80.57925, 32.44885)
+scale = Vector2(-0.27815124, 0.37253204)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(821.80096, 66.43228, 29.116943, 30.207008)
+
+[node name="覆盖5" type="Sprite2D" parent="Node2D"]
+position = Vector2(-97.32354, 32.434452)
+scale = Vector2(0.29492906, 0.3838308)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(821.80096, 66.43228, 29.116943, 29.114975)
+
+[node name="Sprite2D636" type="Sprite2D" parent="Node2D"]
+position = Vector2(-88.72356, 30.700005)
+scale = Vector2(0.3826087, 0.28888884)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(827.0787, 69.110855, 23.839233, 27.528435)
+
+[node name="覆盖12" type="Sprite2D" parent="Node2D"]
+position = Vector2(-80.00001, 32.520374)
+scale = Vector2(-0.27815124, 0.36722347)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(298.02667, 586.24304, 21.08493, 30.299622)
+
+[node name="覆盖14" type="Sprite2D" parent="Node2D"]
+position = Vector2(-85.600006, 32.520374)
+scale = Vector2(-0.27815124, 0.36722347)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(298.02667, 586.24304, 21.08493, 30.299622)
+
+[node name="覆盖15" type="Sprite2D" parent="Node2D"]
+position = Vector2(-91.20001, 32.520374)
+scale = Vector2(-0.27815124, 0.36722347)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(298.02667, 586.24304, 21.08493, 30.299622)
+
+[node name="覆盖16" type="Sprite2D" parent="Node2D"]
+position = Vector2(-97.00003, 32.520374)
+scale = Vector2(-0.27815124, 0.36722347)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(298.02667, 586.24304, 21.08493, 30.299622)
+
+[node name="覆盖17" type="Sprite2D" parent="Node2D"]
+position = Vector2(-98.20001, 32.520374)
+scale = Vector2(-0.27815124, 0.36722347)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(298.02667, 586.24304, 21.08493, 30.299622)
+
+[node name="覆盖6" type="Sprite2D" parent="Node2D"]
+position = Vector2(-62.123535, -63.165546)
+scale = Vector2(0.29492906, 0.3838308)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(821.80096, 66.43228, 29.116943, 29.114975)
+
+[node name="Sprite2D639" type="Sprite2D" parent="Node2D"]
+position = Vector2(-39.76178, -64.90001)
+scale = Vector2(1.5792844, 0.28888884)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(827.0787, 69.110855, 23.839233, 27.528435)
+
+[node name="Sprite2D640" type="Sprite2D" parent="Node2D"]
+position = Vector2(-18.379257, -63.15116)
+scale = Vector2(-0.27815124, 0.37253204)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(821.80096, 66.43228, 29.116943, 30.207008)
+
+[node name="覆盖7" type="Sprite2D" parent="Node2D"]
+position = Vector2(20.876495, -63.165546)
+scale = Vector2(0.29492906, 0.3838308)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(821.80096, 66.43228, 29.116943, 29.114975)
+
+[node name="Sprite2D642" type="Sprite2D" parent="Node2D"]
+position = Vector2(43.238228, -64.90001)
+scale = Vector2(1.5792844, 0.28888884)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(827.0787, 69.110855, 23.839233, 27.528435)
+
+[node name="Sprite2D643" type="Sprite2D" parent="Node2D"]
+position = Vector2(64.62073, -63.15116)
+scale = Vector2(-0.27815124, 0.37253204)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(821.80096, 66.43228, 29.116943, 30.207008)
+
+[node name="Sprite2D641" type="Sprite2D" parent="Node2D"]
+position = Vector2(-40.3657, -59.338684)
+scale = Vector2(-1.0391248, 0.09565602)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(820.70624, 183.75874, 49.17804, 38.932602)
+
+[node name="Sprite2D644" type="Sprite2D" parent="Node2D"]
+position = Vector2(42.634308, -59.338684)
+scale = Vector2(-1.0391248, 0.09565602)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(820.70624, 183.75874, 49.17804, 38.932602)
+
+[node name="Sprite2D8" type="Sprite2D" parent="Node2D"]
+position = Vector2(-32.70021, -28.850029)
+scale = Vector2(0.16567476, 0.16436781)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(196.52197, 303.08853, 134.94012, 78.8931)
+
+[node name="Sprite2D9" type="Sprite2D" parent="Node2D"]
+position = Vector2(-40.600037, -10.723858)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D23" type="Sprite2D" parent="Node2D"]
+position = Vector2(-40.600006, 12.900005)
+scale = Vector2(0.16567476, 0.1692307)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D24" type="Sprite2D" parent="Node2D"]
+position = Vector2(-34, 12.8)
+scale = Vector2(0.16567476, 0.16783214)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D25" type="Sprite2D" parent="Node2D"]
+position = Vector2(-27.400024, 12.6)
+scale = Vector2(0.16567476, 0.16503495)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D26" type="Sprite2D" parent="Node2D"]
+position = Vector2(-20.80017, 12.4761505)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D37" type="Sprite2D" parent="Node2D"]
+position = Vector2(-18.6, 29.800001)
+scale = Vector2(0.18999997, 0.11748252)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D47" type="Sprite2D" parent="Node2D"]
+position = Vector2(-11.056915, 28.900002)
+scale = Vector2(0.19284594, 0.13006994)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D52" type="Sprite2D" parent="Node2D"]
+position = Vector2(-11.056915, 28.900002)
+scale = Vector2(0.19284594, 0.13006994)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D48" type="Sprite2D" parent="Node2D"]
+position = Vector2(-3.5568848, 28.100002)
+scale = Vector2(0.18784413, 0.14125879)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D49" type="Sprite2D" parent="Node2D"]
+position = Vector2(3.9430542, 28.400003)
+scale = Vector2(0.19284594, 0.13706294)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D50" type="Sprite2D" parent="Node2D"]
+position = Vector2(11.542908, 28.500004)
+scale = Vector2(0.19285111, 0.13566433)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D51" type="Sprite2D" parent="Node2D"]
+position = Vector2(18.999786, 28.200003)
+scale = Vector2(0.18998937, 0.13986014)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D27" type="Sprite2D" parent="Node2D"]
+position = Vector2(-14.200287, 12.4761505)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D28" type="Sprite2D" parent="Node2D"]
+position = Vector2(-7.600281, 12.4761505)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D29" type="Sprite2D" parent="Node2D"]
+position = Vector2(-1.0002747, 12.4761505)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D30" type="Sprite2D" parent="Node2D"]
+position = Vector2(5.5996094, 12.4761505)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D31" type="Sprite2D" parent="Node2D"]
+position = Vector2(12.199432, 12.4761505)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D32" type="Sprite2D" parent="Node2D"]
+position = Vector2(18.799347, 12.4761505)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D33" type="Sprite2D" parent="Node2D"]
+position = Vector2(25.399231, 12.4761505)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D34" type="Sprite2D" parent="Node2D"]
+position = Vector2(31.999176, 12.4761505)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D35" type="Sprite2D" parent="Node2D"]
+position = Vector2(38.59915, 12.4761505)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D36" type="Sprite2D" parent="Node2D"]
+position = Vector2(41.39914, 12.4761505)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D10" type="Sprite2D" parent="Node2D"]
+position = Vector2(-34, -10.723858)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D11" type="Sprite2D" parent="Node2D"]
+position = Vector2(-27.400024, -10.723858)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D12" type="Sprite2D" parent="Node2D"]
+position = Vector2(-20.80011, -10.723858)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D13" type="Sprite2D" parent="Node2D"]
+position = Vector2(-14.200195, -10.723858)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D14" type="Sprite2D" parent="Node2D"]
+position = Vector2(-7.6000977, -10.723858)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D15" type="Sprite2D" parent="Node2D"]
+position = Vector2(-1.0000916, -10.723858)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D16" type="Sprite2D" parent="Node2D"]
+position = Vector2(5.599884, -10.723858)
+scale = Vector2(0.16567476, 0.16330278)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D17" type="Sprite2D" parent="Node2D"]
+position = Vector2(12.199799, -10.623854)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D18" type="Sprite2D" parent="Node2D"]
+position = Vector2(18.799652, -10.623854)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D19" type="Sprite2D" parent="Node2D"]
+position = Vector2(25.399597, -10.623854)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D20" type="Sprite2D" parent="Node2D"]
+position = Vector2(31.99945, -10.623854)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D21" type="Sprite2D" parent="Node2D"]
+position = Vector2(38.59955, -10.623854)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D22" type="Sprite2D" parent="Node2D"]
+position = Vector2(41.39972, -10.623854)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("2_68g3i")
+region_enabled = true
+region_rect = Rect2(388.0677, 432.3525, 40.028625, 143.15958)
+
+[node name="Sprite2D53" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, -34.399998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D56" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, -34.399998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D57" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, -29.200005)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D54" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, -29.199997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D55" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, -23.999973)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D58" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, -23.999973)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D59" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, -18.800007)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D60" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, -18.8)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D61" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, -13.599998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D62" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, -13.599998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D63" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, -8.399986)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D64" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, -8.399986)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D65" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, -3.1999664)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D66" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, -3.1999664)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D67" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, 1.9999924)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D68" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, 2)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D69" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, 7.0000687)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D70" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, 7.0000687)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D71" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, 12.200058)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D72" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, 12.200066)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D73" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, 17.39981)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D74" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, 17.39981)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D75" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, 22.599777)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D76" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, 22.599792)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D77" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D78" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D79" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D80" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D81" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D82" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D83" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D84" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D85" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, -34.399998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D86" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, -34.399998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D87" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, -29.200005)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D88" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, -29.199997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D89" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, -23.999973)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D90" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, -23.999973)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D91" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, -18.800007)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D92" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, -18.8)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D93" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, -13.599997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D94" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, -13.599997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D95" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, -8.399986)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D96" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, -8.399986)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D97" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, -3.1999664)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D98" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, -3.1999664)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D99" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, 1.9999924)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D100" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, 2)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D101" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, 7.0000687)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D102" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, 7.0000687)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D103" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, 12.200058)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D104" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, 12.200073)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D105" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, 17.39981)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D106" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, 17.39981)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D107" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, 22.599777)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D108" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, 22.599792)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D109" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D110" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D111" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D112" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D113" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D114" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D115" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D116" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D117" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, -34.399998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D118" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, -34.399998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D119" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, -29.200005)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D120" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, -29.199997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D121" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, -23.999973)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D122" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, -23.999973)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D123" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, -18.800007)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D124" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, -18.8)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D125" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, -13.599997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D126" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, -13.599997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D127" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, -8.399986)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D128" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, -8.399986)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D129" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, -3.1999664)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D130" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, -3.1999664)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D131" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, 1.9999924)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D132" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, 2)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D133" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, 7.0000687)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D134" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, 7.0000687)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D135" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, 12.200058)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D136" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, 12.200073)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D137" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, 17.39981)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D138" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, 17.39981)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D139" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, 22.599777)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D140" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, 22.599792)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D616" type="Sprite2D" parent="Node2D"]
+position = Vector2(86.79968, 22.599777)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D617" type="Sprite2D" parent="Node2D"]
+position = Vector2(81.59985, 22.599792)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D618" type="Sprite2D" parent="Node2D"]
+position = Vector2(97.19971, 22.599777)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D619" type="Sprite2D" parent="Node2D"]
+position = Vector2(91.99988, 22.599792)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D620" type="Sprite2D" parent="Node2D"]
+position = Vector2(107.59979, 22.599777)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D621" type="Sprite2D" parent="Node2D"]
+position = Vector2(102.40015, 22.599792)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D622" type="Sprite2D" parent="Node2D"]
+position = Vector2(117.99957, 22.599777)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D623" type="Sprite2D" parent="Node2D"]
+position = Vector2(112.79974, 22.599792)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D141" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D142" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D143" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D144" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D581" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D582" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D583" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D584" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D585" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D586" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D587" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D588" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D589" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D590" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D591" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D592" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D593" type="Sprite2D" parent="Node2D"]
+position = Vector2(81.59985, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D594" type="Sprite2D" parent="Node2D"]
+position = Vector2(86.799866, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D595" type="Sprite2D" parent="Node2D"]
+position = Vector2(86.799866, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D596" type="Sprite2D" parent="Node2D"]
+position = Vector2(81.59985, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D597" type="Sprite2D" parent="Node2D"]
+position = Vector2(91.99988, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D598" type="Sprite2D" parent="Node2D"]
+position = Vector2(97.19971, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D599" type="Sprite2D" parent="Node2D"]
+position = Vector2(97.19971, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D600" type="Sprite2D" parent="Node2D"]
+position = Vector2(91.99988, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D601" type="Sprite2D" parent="Node2D"]
+position = Vector2(102.400024, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D602" type="Sprite2D" parent="Node2D"]
+position = Vector2(107.59973, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D603" type="Sprite2D" parent="Node2D"]
+position = Vector2(107.59973, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D604" type="Sprite2D" parent="Node2D"]
+position = Vector2(102.400024, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D605" type="Sprite2D" parent="Node2D"]
+position = Vector2(112.79999, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D606" type="Sprite2D" parent="Node2D"]
+position = Vector2(117.999695, 27.79979)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D607" type="Sprite2D" parent="Node2D"]
+position = Vector2(117.999695, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D608" type="Sprite2D" parent="Node2D"]
+position = Vector2(112.79999, 32.9998)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D145" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D146" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, 38.19983)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D147" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D148" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, 43.400055)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D281" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D282" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D283" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.60034, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D284" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.80008, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D285" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200104, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D286" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D287" type="Sprite2D" parent="Node2D"]
+position = Vector2(24.399841, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D288" type="Sprite2D" parent="Node2D"]
+position = Vector2(19.200043, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D289" type="Sprite2D" parent="Node2D"]
+position = Vector2(34.799866, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D290" type="Sprite2D" parent="Node2D"]
+position = Vector2(29.600098, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D291" type="Sprite2D" parent="Node2D"]
+position = Vector2(45.19995, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D292" type="Sprite2D" parent="Node2D"]
+position = Vector2(40.000244, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D293" type="Sprite2D" parent="Node2D"]
+position = Vector2(-37.80049, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D294" type="Sprite2D" parent="Node2D"]
+position = Vector2(-43.00003, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D295" type="Sprite2D" parent="Node2D"]
+position = Vector2(-27.400238, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D296" type="Sprite2D" parent="Node2D"]
+position = Vector2(-32.599945, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D297" type="Sprite2D" parent="Node2D"]
+position = Vector2(-16.999939, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D298" type="Sprite2D" parent="Node2D"]
+position = Vector2(-22.199707, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D299" type="Sprite2D" parent="Node2D"]
+position = Vector2(3.599762, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D300" type="Sprite2D" parent="Node2D"]
+position = Vector2(-1.6000061, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D301" type="Sprite2D" parent="Node2D"]
+position = Vector2(-6.600006, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D302" type="Sprite2D" parent="Node2D"]
+position = Vector2(-11.799774, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D303" type="Sprite2D" parent="Node2D"]
+position = Vector2(14, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D304" type="Sprite2D" parent="Node2D"]
+position = Vector2(8.800201, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D305" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D306" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D307" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D308" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D309" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D310" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, 48.59993)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D311" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D312" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D313" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.60034, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D314" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.80008, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D315" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200104, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D316" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D317" type="Sprite2D" parent="Node2D"]
+position = Vector2(24.399841, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D318" type="Sprite2D" parent="Node2D"]
+position = Vector2(19.200043, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D319" type="Sprite2D" parent="Node2D"]
+position = Vector2(34.799866, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D320" type="Sprite2D" parent="Node2D"]
+position = Vector2(29.600098, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D321" type="Sprite2D" parent="Node2D"]
+position = Vector2(45.19995, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D322" type="Sprite2D" parent="Node2D"]
+position = Vector2(40.000244, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D323" type="Sprite2D" parent="Node2D"]
+position = Vector2(-37.80049, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D324" type="Sprite2D" parent="Node2D"]
+position = Vector2(-43.00003, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D325" type="Sprite2D" parent="Node2D"]
+position = Vector2(-27.400238, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D326" type="Sprite2D" parent="Node2D"]
+position = Vector2(-32.599945, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D327" type="Sprite2D" parent="Node2D"]
+position = Vector2(-16.999939, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D328" type="Sprite2D" parent="Node2D"]
+position = Vector2(-22.199707, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D329" type="Sprite2D" parent="Node2D"]
+position = Vector2(3.599762, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D330" type="Sprite2D" parent="Node2D"]
+position = Vector2(-1.6000061, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D331" type="Sprite2D" parent="Node2D"]
+position = Vector2(-6.600006, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D332" type="Sprite2D" parent="Node2D"]
+position = Vector2(-11.799774, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D333" type="Sprite2D" parent="Node2D"]
+position = Vector2(14, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D334" type="Sprite2D" parent="Node2D"]
+position = Vector2(8.800201, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D335" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D336" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D337" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D338" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D339" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D340" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, 53.59996)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D341" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D342" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D343" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.60034, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D344" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.80008, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D345" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200104, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D346" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D347" type="Sprite2D" parent="Node2D"]
+position = Vector2(24.399841, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D348" type="Sprite2D" parent="Node2D"]
+position = Vector2(19.200043, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D349" type="Sprite2D" parent="Node2D"]
+position = Vector2(34.799866, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D350" type="Sprite2D" parent="Node2D"]
+position = Vector2(29.600098, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D351" type="Sprite2D" parent="Node2D"]
+position = Vector2(45.19995, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D352" type="Sprite2D" parent="Node2D"]
+position = Vector2(40.000244, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D353" type="Sprite2D" parent="Node2D"]
+position = Vector2(-37.80049, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D354" type="Sprite2D" parent="Node2D"]
+position = Vector2(-43.00003, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D355" type="Sprite2D" parent="Node2D"]
+position = Vector2(-27.400238, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D356" type="Sprite2D" parent="Node2D"]
+position = Vector2(-32.599945, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D357" type="Sprite2D" parent="Node2D"]
+position = Vector2(-16.999939, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D358" type="Sprite2D" parent="Node2D"]
+position = Vector2(-22.199707, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D359" type="Sprite2D" parent="Node2D"]
+position = Vector2(3.599762, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D360" type="Sprite2D" parent="Node2D"]
+position = Vector2(-1.6000061, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D361" type="Sprite2D" parent="Node2D"]
+position = Vector2(-6.600006, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D362" type="Sprite2D" parent="Node2D"]
+position = Vector2(-11.799774, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D363" type="Sprite2D" parent="Node2D"]
+position = Vector2(14, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D364" type="Sprite2D" parent="Node2D"]
+position = Vector2(8.800201, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D365" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D366" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D367" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D368" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D369" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D370" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, 58.799835)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D610" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D638" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D645" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.60034, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D646" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.80008, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D647" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200104, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D648" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D649" type="Sprite2D" parent="Node2D"]
+position = Vector2(24.399841, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D650" type="Sprite2D" parent="Node2D"]
+position = Vector2(19.200043, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D651" type="Sprite2D" parent="Node2D"]
+position = Vector2(34.799866, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D652" type="Sprite2D" parent="Node2D"]
+position = Vector2(29.600098, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D653" type="Sprite2D" parent="Node2D"]
+position = Vector2(45.19995, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D654" type="Sprite2D" parent="Node2D"]
+position = Vector2(40.000244, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D655" type="Sprite2D" parent="Node2D"]
+position = Vector2(-37.80049, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D656" type="Sprite2D" parent="Node2D"]
+position = Vector2(-43.00003, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D657" type="Sprite2D" parent="Node2D"]
+position = Vector2(-27.400238, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D658" type="Sprite2D" parent="Node2D"]
+position = Vector2(-32.599945, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D659" type="Sprite2D" parent="Node2D"]
+position = Vector2(-16.999939, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D660" type="Sprite2D" parent="Node2D"]
+position = Vector2(-22.199707, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D661" type="Sprite2D" parent="Node2D"]
+position = Vector2(3.599762, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D662" type="Sprite2D" parent="Node2D"]
+position = Vector2(-1.6000061, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D663" type="Sprite2D" parent="Node2D"]
+position = Vector2(-6.600006, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D664" type="Sprite2D" parent="Node2D"]
+position = Vector2(-11.799774, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D665" type="Sprite2D" parent="Node2D"]
+position = Vector2(14, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D666" type="Sprite2D" parent="Node2D"]
+position = Vector2(8.800201, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D667" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D668" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D669" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D670" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D671" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, 63.99991)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D672" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.40021, 64)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D371" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D372" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D373" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.60034, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D374" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.80008, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D375" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200104, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D376" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D377" type="Sprite2D" parent="Node2D"]
+position = Vector2(24.399841, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D378" type="Sprite2D" parent="Node2D"]
+position = Vector2(19.200043, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D379" type="Sprite2D" parent="Node2D"]
+position = Vector2(34.799866, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D380" type="Sprite2D" parent="Node2D"]
+position = Vector2(29.600098, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D381" type="Sprite2D" parent="Node2D"]
+position = Vector2(45.19995, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D382" type="Sprite2D" parent="Node2D"]
+position = Vector2(40.000244, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D383" type="Sprite2D" parent="Node2D"]
+position = Vector2(-37.80049, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D384" type="Sprite2D" parent="Node2D"]
+position = Vector2(-43.00003, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D385" type="Sprite2D" parent="Node2D"]
+position = Vector2(-27.400238, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D386" type="Sprite2D" parent="Node2D"]
+position = Vector2(-32.599945, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D387" type="Sprite2D" parent="Node2D"]
+position = Vector2(-16.999939, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D388" type="Sprite2D" parent="Node2D"]
+position = Vector2(-22.199707, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D389" type="Sprite2D" parent="Node2D"]
+position = Vector2(3.599762, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D390" type="Sprite2D" parent="Node2D"]
+position = Vector2(-1.6000061, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D391" type="Sprite2D" parent="Node2D"]
+position = Vector2(-6.600006, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D392" type="Sprite2D" parent="Node2D"]
+position = Vector2(-11.799774, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D393" type="Sprite2D" parent="Node2D"]
+position = Vector2(14, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D394" type="Sprite2D" parent="Node2D"]
+position = Vector2(8.800201, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D395" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D396" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D397" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D398" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D399" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D400" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D431" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D432" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D433" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.60034, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D434" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.80008, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D435" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200104, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D436" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D437" type="Sprite2D" parent="Node2D"]
+position = Vector2(24.399841, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D438" type="Sprite2D" parent="Node2D"]
+position = Vector2(19.200043, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D439" type="Sprite2D" parent="Node2D"]
+position = Vector2(34.799866, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D440" type="Sprite2D" parent="Node2D"]
+position = Vector2(29.600098, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D441" type="Sprite2D" parent="Node2D"]
+position = Vector2(45.19995, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D442" type="Sprite2D" parent="Node2D"]
+position = Vector2(40.000244, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D443" type="Sprite2D" parent="Node2D"]
+position = Vector2(-37.80049, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D444" type="Sprite2D" parent="Node2D"]
+position = Vector2(-43.00003, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D445" type="Sprite2D" parent="Node2D"]
+position = Vector2(-27.400238, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D446" type="Sprite2D" parent="Node2D"]
+position = Vector2(-32.599945, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D447" type="Sprite2D" parent="Node2D"]
+position = Vector2(-16.999939, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D448" type="Sprite2D" parent="Node2D"]
+position = Vector2(-22.199707, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D449" type="Sprite2D" parent="Node2D"]
+position = Vector2(3.599762, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D450" type="Sprite2D" parent="Node2D"]
+position = Vector2(-1.6000061, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D451" type="Sprite2D" parent="Node2D"]
+position = Vector2(-6.600006, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D452" type="Sprite2D" parent="Node2D"]
+position = Vector2(-11.799774, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D453" type="Sprite2D" parent="Node2D"]
+position = Vector2(14, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D454" type="Sprite2D" parent="Node2D"]
+position = Vector2(8.800201, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D455" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D456" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D457" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D458" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D459" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D460" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, -44.800026)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D461" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D462" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D463" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.60034, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D464" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.80008, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D465" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200104, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D466" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D467" type="Sprite2D" parent="Node2D"]
+position = Vector2(24.399841, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D468" type="Sprite2D" parent="Node2D"]
+position = Vector2(19.200043, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D469" type="Sprite2D" parent="Node2D"]
+position = Vector2(34.799866, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D470" type="Sprite2D" parent="Node2D"]
+position = Vector2(29.600098, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D471" type="Sprite2D" parent="Node2D"]
+position = Vector2(45.19995, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D472" type="Sprite2D" parent="Node2D"]
+position = Vector2(40.000244, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D473" type="Sprite2D" parent="Node2D"]
+position = Vector2(-37.80049, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D474" type="Sprite2D" parent="Node2D"]
+position = Vector2(-43.00003, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D475" type="Sprite2D" parent="Node2D"]
+position = Vector2(-27.400238, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D476" type="Sprite2D" parent="Node2D"]
+position = Vector2(-32.599945, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D477" type="Sprite2D" parent="Node2D"]
+position = Vector2(-16.999939, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D478" type="Sprite2D" parent="Node2D"]
+position = Vector2(-22.199707, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D479" type="Sprite2D" parent="Node2D"]
+position = Vector2(3.599762, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D480" type="Sprite2D" parent="Node2D"]
+position = Vector2(-1.6000061, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D481" type="Sprite2D" parent="Node2D"]
+position = Vector2(-6.600006, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D482" type="Sprite2D" parent="Node2D"]
+position = Vector2(-11.799774, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D483" type="Sprite2D" parent="Node2D"]
+position = Vector2(14, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D484" type="Sprite2D" parent="Node2D"]
+position = Vector2(8.800201, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D485" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D486" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D487" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D488" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D489" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D490" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D491" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D492" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D493" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.60034, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D494" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.80008, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D495" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200104, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D496" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D497" type="Sprite2D" parent="Node2D"]
+position = Vector2(24.399841, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D498" type="Sprite2D" parent="Node2D"]
+position = Vector2(19.200043, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D499" type="Sprite2D" parent="Node2D"]
+position = Vector2(34.799866, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D500" type="Sprite2D" parent="Node2D"]
+position = Vector2(29.600098, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D501" type="Sprite2D" parent="Node2D"]
+position = Vector2(45.19995, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D502" type="Sprite2D" parent="Node2D"]
+position = Vector2(40.000244, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D503" type="Sprite2D" parent="Node2D"]
+position = Vector2(-37.80049, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D504" type="Sprite2D" parent="Node2D"]
+position = Vector2(-43.00003, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D505" type="Sprite2D" parent="Node2D"]
+position = Vector2(-27.400238, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D506" type="Sprite2D" parent="Node2D"]
+position = Vector2(-32.599945, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D507" type="Sprite2D" parent="Node2D"]
+position = Vector2(-16.999939, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D508" type="Sprite2D" parent="Node2D"]
+position = Vector2(-22.199707, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D509" type="Sprite2D" parent="Node2D"]
+position = Vector2(3.599762, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D510" type="Sprite2D" parent="Node2D"]
+position = Vector2(-1.6000061, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D511" type="Sprite2D" parent="Node2D"]
+position = Vector2(-6.600006, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D512" type="Sprite2D" parent="Node2D"]
+position = Vector2(-11.799774, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D513" type="Sprite2D" parent="Node2D"]
+position = Vector2(14, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D514" type="Sprite2D" parent="Node2D"]
+position = Vector2(8.800201, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D515" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D516" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D517" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D518" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D519" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D520" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, -50.00003)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D521" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D522" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D523" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.60034, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D524" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.80008, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D525" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200104, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D526" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D527" type="Sprite2D" parent="Node2D"]
+position = Vector2(24.399841, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D528" type="Sprite2D" parent="Node2D"]
+position = Vector2(19.200043, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D529" type="Sprite2D" parent="Node2D"]
+position = Vector2(34.799866, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D530" type="Sprite2D" parent="Node2D"]
+position = Vector2(29.600098, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D531" type="Sprite2D" parent="Node2D"]
+position = Vector2(45.19995, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D532" type="Sprite2D" parent="Node2D"]
+position = Vector2(40.000244, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D533" type="Sprite2D" parent="Node2D"]
+position = Vector2(-37.80049, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D534" type="Sprite2D" parent="Node2D"]
+position = Vector2(-43.00003, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D535" type="Sprite2D" parent="Node2D"]
+position = Vector2(-27.400238, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D536" type="Sprite2D" parent="Node2D"]
+position = Vector2(-32.599945, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D537" type="Sprite2D" parent="Node2D"]
+position = Vector2(-16.999939, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D538" type="Sprite2D" parent="Node2D"]
+position = Vector2(-22.199707, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D539" type="Sprite2D" parent="Node2D"]
+position = Vector2(3.599762, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D540" type="Sprite2D" parent="Node2D"]
+position = Vector2(-1.6000061, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D541" type="Sprite2D" parent="Node2D"]
+position = Vector2(-6.600006, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D542" type="Sprite2D" parent="Node2D"]
+position = Vector2(-11.799774, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D543" type="Sprite2D" parent="Node2D"]
+position = Vector2(14, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D544" type="Sprite2D" parent="Node2D"]
+position = Vector2(8.800201, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D545" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D546" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D547" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D548" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D549" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D550" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D551" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D552" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D612" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, -60.40004)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D625" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, -60.40004)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D626" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, -65.599976)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D627" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, -65.599976)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D628" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, -70.79997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D629" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, -70.79997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D630" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.39984, -60.40004)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D631" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.20001, -60.40004)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D632" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.39984, -65.599976)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D633" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.20001, -65.599976)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D634" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.39984, -70.79997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D635" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.20001, -70.79997)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D553" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.60034, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D554" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.80008, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D555" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200104, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D556" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D557" type="Sprite2D" parent="Node2D"]
+position = Vector2(24.399841, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D558" type="Sprite2D" parent="Node2D"]
+position = Vector2(19.200043, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D559" type="Sprite2D" parent="Node2D"]
+position = Vector2(34.799866, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D560" type="Sprite2D" parent="Node2D"]
+position = Vector2(29.600098, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D561" type="Sprite2D" parent="Node2D"]
+position = Vector2(45.19995, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D562" type="Sprite2D" parent="Node2D"]
+position = Vector2(40.000244, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D563" type="Sprite2D" parent="Node2D"]
+position = Vector2(-37.80049, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D564" type="Sprite2D" parent="Node2D"]
+position = Vector2(-43.00003, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D565" type="Sprite2D" parent="Node2D"]
+position = Vector2(-27.400238, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D566" type="Sprite2D" parent="Node2D"]
+position = Vector2(-32.599945, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D567" type="Sprite2D" parent="Node2D"]
+position = Vector2(-16.999939, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D568" type="Sprite2D" parent="Node2D"]
+position = Vector2(-22.199707, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D569" type="Sprite2D" parent="Node2D"]
+position = Vector2(3.599762, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D570" type="Sprite2D" parent="Node2D"]
+position = Vector2(-1.6000061, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D571" type="Sprite2D" parent="Node2D"]
+position = Vector2(-6.600006, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D572" type="Sprite2D" parent="Node2D"]
+position = Vector2(-11.799774, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D573" type="Sprite2D" parent="Node2D"]
+position = Vector2(14, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D574" type="Sprite2D" parent="Node2D"]
+position = Vector2(8.800201, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D575" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D576" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D577" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D578" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D579" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D580" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, -55.200027)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="401" type="Sprite2D" parent="Node2D"]
+position = Vector2(-69.00018, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D402" type="Sprite2D" parent="Node2D"]
+position = Vector2(-74.20002, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D403" type="Sprite2D" parent="Node2D"]
+position = Vector2(-58.60034, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D404" type="Sprite2D" parent="Node2D"]
+position = Vector2(-63.80008, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D405" type="Sprite2D" parent="Node2D"]
+position = Vector2(-48.200104, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D406" type="Sprite2D" parent="Node2D"]
+position = Vector2(-53.399857, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D407" type="Sprite2D" parent="Node2D"]
+position = Vector2(24.399841, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D408" type="Sprite2D" parent="Node2D"]
+position = Vector2(19.200043, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D409" type="Sprite2D" parent="Node2D"]
+position = Vector2(34.799866, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D410" type="Sprite2D" parent="Node2D"]
+position = Vector2(29.600098, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D411" type="Sprite2D" parent="Node2D"]
+position = Vector2(45.19995, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D412" type="Sprite2D" parent="Node2D"]
+position = Vector2(40.000244, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D413" type="Sprite2D" parent="Node2D"]
+position = Vector2(-37.80049, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D414" type="Sprite2D" parent="Node2D"]
+position = Vector2(-43.00003, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D415" type="Sprite2D" parent="Node2D"]
+position = Vector2(-27.400238, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D416" type="Sprite2D" parent="Node2D"]
+position = Vector2(-32.599945, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D417" type="Sprite2D" parent="Node2D"]
+position = Vector2(-16.999939, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D418" type="Sprite2D" parent="Node2D"]
+position = Vector2(-22.199707, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D419" type="Sprite2D" parent="Node2D"]
+position = Vector2(3.599762, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D420" type="Sprite2D" parent="Node2D"]
+position = Vector2(-1.6000061, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D421" type="Sprite2D" parent="Node2D"]
+position = Vector2(-6.600006, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D422" type="Sprite2D" parent="Node2D"]
+position = Vector2(-11.799774, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D423" type="Sprite2D" parent="Node2D"]
+position = Vector2(14, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D424" type="Sprite2D" parent="Node2D"]
+position = Vector2(8.800201, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D425" type="Sprite2D" parent="Node2D"]
+position = Vector2(55.599792, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D426" type="Sprite2D" parent="Node2D"]
+position = Vector2(50.399963, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D427" type="Sprite2D" parent="Node2D"]
+position = Vector2(65.999756, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D428" type="Sprite2D" parent="Node2D"]
+position = Vector2(60.799988, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D429" type="Sprite2D" parent="Node2D"]
+position = Vector2(76.3999, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="Sprite2D430" type="Sprite2D" parent="Node2D"]
+position = Vector2(71.200195, -39.600136)
+scale = Vector2(0.16567476, 0.16470136)
+texture = ExtResource("3_rat3o")
+region_enabled = true
+region_rect = Rect2(221.70096, 927.1053, 32.14966, 32.522034)
+
+[node name="横向墙边2" type="Sprite2D" parent="Node2D"]
+position = Vector2(-42.167572, -36.000008)
+rotation = -6.2831855
+scale = Vector2(0.16260247, 0.16588248)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(554.7885, 144.50076, 62.20294, 17.25711)
+
+[node name="横向墙边4" type="Sprite2D" parent="Node2D"]
+position = Vector2(42.844727, -36.00003)
+rotation = -9.424778
+scale = Vector2(0.16299964, 0.16588248)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(554.7885, 144.50076, 62.20294, 17.25711)
+
+[node name="横向墙边3" type="Sprite2D" parent="Node2D"]
+position = Vector2(3.11911, -36.000004)
+rotation = -6.2831855
+scale = Vector2(2.316126, 0.16588248)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(581.34033, 144.50076, 35.651123, 17.25711)
+
+[node name="横向墙边6" type="Sprite2D" parent="Node2D"]
+position = Vector2(-29.035263, 25.495314)
+rotation = -6.2831855
+scale = Vector2(0.38323727, 0.17945626)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(581.34033, 144.27217, 35.651123, 17.453949)
+
+[node name="横向墙边8" type="Sprite2D" parent="Node2D"]
+position = Vector2(101.39399, 6.4953156)
+rotation = -6.2831855
+scale = Vector2(0.6249077, 0.17945626)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(581.34033, 144.27217, 35.651123, 17.453949)
+
+[node name="横向墙边7" type="Sprite2D" parent="Node2D"]
+position = Vector2(30.037172, 25.514769)
+rotation = -6.2831855
+scale = Vector2(0.39855748, 0.17123474)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(581.34033, 144.27217, 35.651123, 17.453949)
+
+[node name="横向墙边不带黑框3" type="Sprite2D" parent="Node2D"]
+position = Vector2(-41.200005, 21.200005)
+scale = Vector2(0.16, 0.17884122)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(287.6341, 0.22063065, 75.37204, 65.56145)
+
+[node name="横向墙边不带黑框6" type="Sprite2D" parent="Node2D"]
+position = Vector2(85.19989, 2.1999855)
+scale = Vector2(0.16, 0.17884122)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(287.6341, 0.22063065, 75.37204, 65.56145)
+
+[node name="横向墙边不带黑框4" type="Sprite2D" parent="Node2D"]
+position = Vector2(41.725876, 21.397848)
+scale = Vector2(-0.16027567, 0.17145078)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(288.1886, 0.22063065, 74.817535, 65.56145)
+
+[node name="竖向墙4" type="Sprite2D" parent="Node2D"]
+position = Vector2(-45.50003, 11.586456)
+scale = Vector2(0.1619048, 0.116436295)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(554.96027, 68.90336, 21.000671, 74.52352)
+
+[node name="竖向墙5" type="Sprite2D" parent="Node2D"]
+position = Vector2(-45.50003, -9.352699)
+scale = Vector2(0.1619048, 0.6823595)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(554.96027, 68.90336, 21.000671, 74.52352)
+
+[node name="横向墙边5" type="Sprite2D" parent="Node2D"]
+position = Vector2(83.43262, 36.400024)
+rotation = -6.2831855
+scale = Vector2(0.16260247, 0.16588248)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(554.7885, 144.50076, 62.20294, 17.25711)
+
+[node name="横向墙边9" type="Sprite2D" parent="Node2D"]
+position = Vector2(107.51909, 36.39995)
+rotation = -6.2831855
+scale = Vector2(1.1046977, 0.16588248)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(581.34033, 144.50076, 35.651123, 17.25711)
+
+[node name="竖向墙8" type="Sprite2D" parent="Node2D"]
+position = Vector2(80.09985, 63.0473)
+scale = Vector2(0.1619048, 0.6823595)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(554.96027, 68.90336, 21.000671, 74.52352)
+
+[node name="竖向墙7" type="Sprite2D" parent="Node2D"]
+position = Vector2(80.89996, -36.6)
+scale = Vector2(0.1619048, 0.9405407)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(554.96027, 68.90336, 21.000671, 74.52352)
+
+[node name="竖向墙6" type="Sprite2D" parent="Node2D"]
+position = Vector2(46.038094, -9.400002)
+scale = Vector2(0.15619086, 0.6823595)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(554.96027, 68.90336, 20.70166, 74.52352)
+
+[node name="横向墙边10" type="Sprite2D" parent="Node2D"]
+position = Vector2(-94.36285, 25.51477)
+rotation = -6.2831855
+scale = Vector2(0.39855748, 0.17123474)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(581.34033, 144.27217, 35.651123, 17.453949)
+
+[node name="横向墙边不带黑框7" type="Sprite2D" parent="Node2D"]
+position = Vector2(-82.60001, 21.400003)
+scale = Vector2(-0.16251948, 0.17145078)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(288.1886, 0.22063065, 74.817535, 65.56145)
+
+[node name="竖向墙9" type="Sprite2D" parent="Node2D"]
+position = Vector2(-78.2, -28.17635)
+scale = Vector2(0.1619048, 1.1898284)
+texture = ExtResource("5_a7mgd")
+region_enabled = true
+region_rect = Rect2(554.96027, 68.90336, 21.000671, 74.52352)
+
+[node name="横向墙边不带黑框5" type="Sprite2D" parent="Node2D"]
+visible = false
+position = Vector2(-29.366909, 25.785254)
+rotation = -1.5707966
+scale = Vector2(0.15266684, 0.18009703)
+texture = ExtResource("3_saqw8")
+region_enabled = true
+region_rect = Rect2(30.285, 68.244, 14.432, 168.047)
+
+[node name="横向墙边不带黑框8" type="Sprite2D" parent="Node2D"]
+visible = false
+position = Vector2(-29.366909, 25.785254)
+rotation = -1.5707966
+scale = Vector2(0.15266684, 0.18009703)
+texture = ExtResource("3_saqw8")
+region_enabled = true
+region_rect = Rect2(30.285, 68.244, 14.432, 168.047)
+
+[node name="Camera2D" type="Camera2D" parent="Node2D"]
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+visible = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+visible = false
+layout_mode = 2
+
+[node name="Play" type="Button" parent="MarginContainer/VBoxContainer"]
+visible = false
+layout_mode = 2
+text = "开始游戏"
+
+[node name="Options" type="Button" parent="MarginContainer/VBoxContainer"]
+visible = false
+layout_mode = 2
+text = "游戏设置"
+
+[node name="Quit" type="Button" parent="MarginContainer/VBoxContainer"]
+visible = false
+layout_mode = 2
+text = "退出游戏"
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Quit" to="." method="_on_quit_pressed"]

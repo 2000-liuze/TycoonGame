@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://bngljqm4qjdtr"]
+
+[ext_resource type="Texture2D" uid="uid://ctqtfwcty3h0c" path="res://assets/Modern tiles_Free/Old/Tileset_16x16_9.png" id="1_70oq6"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_70oq6")
